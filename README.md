@@ -36,3 +36,32 @@ style.css
   </footer>
 </body>
 </html>
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background-color: #0078d4;
+  color: white;
+  padding: 30px 10px;
+}
+
+section {
+  padding: 40px 20px;
+  background: white;
+  margin: 20px auto;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+  background: #0078d4;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+}
