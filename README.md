@@ -1,5 +1,5 @@
 # growtechac
-GROWTECH AC website with HTML and CSS.
+Website for GrowTech AC with HTML and CSS.
 index.html
 style.css
 <!DOCTYPE html>
